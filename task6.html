@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Form</h1>
+    <table>
+        <form>
+        <tr>
+            <td>Name</td>
+            <td><input type="text" id="sname"></td>
+        </tr>
+        <tr>
+            <td>Age</td>
+            <td><input type="number" id="age"></td>
+        </tr>
+        <tr>
+            <td>Gender</td>
+            <td><input type="radio" value="male" name="gender">Male
+            <input type="radio" value="female" name="gender">Female</td>
+        </tr>
+        <tr>
+            <td>Course</td>
+            <td><select id="Course" name="Course">
+                <option value="Java">Java</option>
+                <option value="Python">Python</option>
+            </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="email" id="email"></td>
+        </tr>
+        <tr>
+            <td><button id="save">Save</button></td>
+        </tr>
+        </form>
+    </table>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Course</th>
+            <th>Email</th>
+        </tr>
+        <tbody id="result"></tbody>
+    </table>
+</body>
+<script>
+    var res = document.getElementById("result")
+    var sname=document.getElementById("sname")
+    var age=document.getElementById("age")
+    
+    var course=document.getElementById("Course")
+    var email=document.getElementById("email")
+    
+   var btn=document.getElementById("save")
+
+   btn.addEventListener("click",function(event){
+      event.preventDefault();
+      var gender=document.querySelector('input[name="gender"]:checked');
+      var gen=gender ? gender.value : "";
+      var row=document.createElement("tr")
+      row.innerHTML=`<td>${sname.value}</td>
+      <td>${age.value}</td>
+      <td>${gen}</td>
+      <td>${course.value}</td>
+      <td>${email.value}</td>`
+      res.appendChild(row);
+   })
+  
+</script>
+</html>

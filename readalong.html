@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>ReadAlong</h1>
+    </div>
+<div class="container">
+    <div class="book-container">
+        <h2>Wings of Fire</h2>
+        <h3>Abdul Kalam</h3>
+        <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, praesentium exercitationem error non similique ab nemo, quia assumenda a dolores voluptates nobis expedita adipisci amet consequuntur sint quod architecto quos.</h5>
+        <button onclick="deletebook(event)">Delete</button>
+    </div>
+</div>
+<button class="add-btn" id="add-popup-btn">+</button>
+<div class="popup-overlay">
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="Title" id="book-title-input">
+            <input type="text" placeholder="Author" id="book-author-input">
+            <textarea placeholder="Shortdescription" id="book-description-input"></textarea>
+            <button id="add-book">Add</button>
+            <button id="cancel-popup">Cancel</button>
+        </form>
+    </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>

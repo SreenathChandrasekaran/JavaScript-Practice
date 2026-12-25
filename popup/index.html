@@ -1,0 +1,47 @@
+<style>
+    .overlay{
+        width: 100px;
+        height: 100px;
+        background-color:black;
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        opacity: 0.8;
+        z-index: 1;
+        display: none;
+    }
+
+    .popupbox{
+        position: absolute;
+        z-index: 2;
+        background-color: aliceblue;
+        border-radius: 20px;
+        color: black;
+        width: 40%;
+        padding: 20px;
+        left: 30%;
+        display:none;
+    }
+</style>
+
+
+
+<button onclick="show()">
+    Show
+</button>
+<div class="overlay"></div>
+<div class="popupbox">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque cumque quae recusandae. Libero quaerat tenetur et facere beatae laboriosam. Harum vitae quis omnis perferendis error commodi quod, atque repellat temporibus!</p>
+    <button>Close
+
+    </button>
+</div>
+<script>
+     var popupoverlay=document.querySelector(".overlay")
+     var popupbox=document.querySelector(".popupbox")
+     function show(){
+        popupbox.style.display="block"
+        popupoverlay.style.display="block"
+     }
+
+</script>
